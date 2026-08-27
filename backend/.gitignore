@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+foodninja.db
+uploads/*
+!uploads/.gitkeep
